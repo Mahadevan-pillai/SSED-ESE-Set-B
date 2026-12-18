@@ -103,6 +103,8 @@ The dashboard monitors request rate, P95 response latency, HTTP 5xx errors and b
 - Evaluation interval: 1 minute
 - Minimum traffic: Above 0.1 requests per second
 
+
 ### Limitations
 
 Backend scrape availability is used instead of kube-state-metrics Pod readiness metrics. Application URLs require active Kubernetes port-forwarding sessions.
+
